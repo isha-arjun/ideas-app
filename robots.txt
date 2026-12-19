@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://isha-ideas-app.vercel.app/sitemap.xml
